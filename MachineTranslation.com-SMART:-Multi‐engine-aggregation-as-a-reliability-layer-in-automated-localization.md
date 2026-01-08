@@ -1,5 +1,3 @@
-# MachineTranslation.com SMART: Multi-engine aggregation as a reliability layer in automated localization
-
 _Last updated: January 08, 2026_
 
 Automated localization is easy to start and hard to trust at scale. Teams ship UI strings, help-center
